@@ -10,6 +10,8 @@ The tagline:
 
 > Nightshift measures the x402 agent-payments economy on-chain, and corrects its numbers in public.
 
+Referral: https://make.fun/r/xk7vph3j
+
 ## Run it
 
 ```sh
